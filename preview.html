@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAAGA Q3 2026 Launch Map</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0b1020;
+    --card:#151c33;
+    --accent:#7c5cff;
+    --accent2:#00d4ff;
+    --text:#f5f7ff;
+    --muted:#a8b0c7;
+    --success:#33d17a;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:linear-gradient(180deg,#090d1a,#121b35);
+    color:var(--text);
+    min-height:100vh;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.hero{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 14px;
+    border-radius:999px;
+    background:rgba(124,92,255,.15);
+    border:1px solid rgba(124,92,255,.4);
+    color:#cfc6ff;
+    font-size:.85rem;
+}
+
+.hero h1{
+    margin-top:18px;
+    font-size:clamp(2rem,6vw,4rem);
+    font-weight:800;
+}
+
+.hero p{
+    margin-top:15px;
+    color:var(--muted);
+    max-width:750px;
+    margin-inline:auto;
+    line-height:1.7;
+}
+
+.objective{
+    margin-top:30px;
+    background:linear-gradient(135deg,#7c5cff,#00d4ff);
+    color:white;
+    border-radius:24px;
+    padding:28px;
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+.objective h2{
+    margin-bottom:10px;
+}
+
+.grid{
+    display:grid;
+    gap:20px;
+    margin-top:35px;
+}
+
+.shows{
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+
+.card{
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border-radius:22px;
+    padding:24px;
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:rgba(124,92,255,.5);
+}
+
+.card h3{
+    margin-bottom:12px;
+}
+
+.card p{
+    color:var(--muted);
+    line-height:1.65;
+}
+
+.section-title{
+    margin-top:55px;
+    margin-bottom:20px;
+    font-size:1.8rem;
+}
+
+.market-grid{
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+}
+
+.market{
+    position:relative;
+    overflow:hidden;
+}
+
+.market::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:4px;
+    height:100%;
+    background:linear-gradient(var(--accent),var(--accent2));
+}
+
+.market ul{
+    margin-top:12px;
+    padding-left:18px;
+}
+
+.market li{
+    margin-bottom:10px;
+    color:var(--muted);
+}
+
+.budget-card{
+    padding:25px;
+}
+
+.progress{
+    height:12px;
+    background:#232c4b;
+    border-radius:999px;
+    overflow:hidden;
+    margin-top:10px;
+}
+
+.progress span{
+    display:block;
+    height:100%;
+    border-radius:999px;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+}
+
+.amount{
+    color:#fff;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.kpi-grid{
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+
+.kpi{
+    text-align:center;
+}
+
+.kpi-icon{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.kpi p{
+    color:var(--muted);
+    margin-top:10px;
+}
+
+.footer{
+    text-align:center;
+    color:var(--muted);
+    margin-top:60px;
+    padding-bottom:40px;
+}
+
+@media(max-width:600px){
+    .objective{
+        padding:22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <section class="hero">
+        <span class="badge">RAAGA OTT • Q3 2026 LAUNCH MAP</span>
+        <h1>Reverse Churn. Drive Subscriptions.</h1>
+        <p>
+            Deploy an ₹18 Crore marketing investment across high-impact content,
+            precision targeting, influencer amplification, and regional storytelling
+            to convert ad-tier viewers into loyal paid subscribers.
+        </p>
+    </section>
+
+    <section class="objective">
+        <h2>🎯 Core Objective</h2>
+        <p>
+            Deploy a <strong>₹18 Crore</strong> marketing budget over
+            <strong>3 months</strong> to reverse
+            <strong>14% quarterly user churn</strong> and increase
+            <strong>ad-tier to paid subscription conversion</strong>.
+        </p>
+    </section>
+
+    <h2 class="section-title">🎬 The Three Flagship Originals</h2>
+
+    <div class="grid shows">
+
+        <div class="card">
+            <h3>🔥 Tamil Political Thriller</h3>
+            <p>
+                High-stakes, documentary-style prestige cinema exploring
+                power, corruption, and societal tensions. Built for audiences
+                seeking complex, gray-shaded characters and meaningful commentary.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🏡 Malayalam Family Drama</h3>
+            <p>
+                A slow-burn, national-award-caliber story driven by emotional
+                nuance, atmosphere, and family dynamics. Designed for premium,
+                arthouse-oriented viewers.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎵 Telugu YA Musical</h3>
+            <p>
+                Vibrant, energetic, and music-first storytelling tailored for
+                youth audiences. Built for digital engagement, reels, trends,
+                and social amplification.
+            </p>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">🌏 Audience-by-Language Insights</h2>
+
+    <div class="grid market-grid">
+
+        <div class="card market">
+            <h3>Tamil Market</h3>
+            <ul>
+                <li>Audience fatigue with formulaic hero-worship narratives.</li>
+                <li>Demand for realism and layered protagonists.</li>
+                <li>Strong appetite for social and political commentary.</li>
+            </ul>
+        </div>
+
+        <div class="card market">
+            <h3>Malayalam Market</h3>
+            <ul>
+                <li>Arthouse sensibilities dominate content choices.</li>
+                <li>Highly sensitive to melodrama and overstatement.</li>
+                <li>Pacing and cinematography often outweigh star power.</li>
+            </ul>
+        </div>
+
+        <div class="card market">
+            <h3>Telugu Market</h3>
+            <ul>
+                <li>Music drives discovery and cultural relevance.</li>
+                <li>Visual scale fuels shareability.</li>
+                <li>Youth-first digital formats outperform TV-style storytelling.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">💰 Media Channel Mix</h2>
+
+    <div class="grid">
+
+        <div class="card budget-card">
+            <h3>Digital & Performance Marketing (45%)</h3>
+            <div class="progress"><span style="width:45%"></span></div>
+            <div class="amount">₹8.1 Crore</div>
+            <p style="margin-top:12px;color:var(--muted);">
+                Precision targeting of lapsed streamers using regionalized,
+                conversion-focused campaigns.
+            </p>
+        </div>
+
+        <div class="card budget-card">
+            <h3>Influencers & Social Roadblocks (25%)</h3>
+            <div class="progress"><span style="width:25%"></span></div>
+            <div class="amount">₹4.5 Crore</div>
+            <p style="margin-top:12px;color:var(--muted);">
+                South Indian meme ecosystems, creators, and film critics
+                driving event-level launch hype.
+            </p>
+        </div>
+
+        <div class="card budget-card">
+            <h3>OOH & Ambient Media (20%)</h3>
+            <div class="progress"><span style="width:20%"></span></div>
+            <div class="amount">₹3.6 Crore</div>
+            <p style="margin-top:12px;color:var(--muted);">
+                Premium visibility across Chennai, Hyderabad, and Kochi
+                transit and arterial locations.
+            </p>
+        </div>
+
+        <div class="card budget-card">
+            <h3>Strategic TV Spots (10%)</h3>
+            <div class="progress"><span style="width:10%"></span></div>
+            <div class="amount">₹1.8 Crore</div>
+            <p style="margin-top:12px;color:var(--muted);">
+                Selective premium placements during high-viewership regional
+                cultural events.
+            </p>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">📊 Measurement Framework</h2>
+
+    <div class="grid kpi-grid">
+
+        <div class="card kpi">
+            <div class="kpi-icon">🎯</div>
+            <h3>Primary KPI</h3>
+            <p>
+                Paid subscriber acquisition and 30-day retention rate
+                to directly address churn reduction.
+            </p>
+        </div>
+
+        <div class="card kpi">
+            <div class="kpi-icon">📱</div>
+            <h3>App Downloads</h3>
+            <p>
+                Track acquisition velocity and regional demand generation.
+            </p>
+        </div>
+
+        <div class="card kpi">
+            <div class="kpi-icon">🔄</div>
+            <h3>Ad-to-Paid Conversion</h3>
+            <p>
+                Measure efficiency of subscription upsell funnels.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <strong>RAAGA Q3 2026</strong><br>
+        Regional Originals • Precision Marketing • Subscriber Growth
+    </div>
+
+</div>
+
+</body>
+</html>
